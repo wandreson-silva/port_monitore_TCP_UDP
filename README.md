@@ -1,4 +1,6 @@
 # port_monitore_TCP_UDP
+
+# Script em PowerShell para monitorar o status de todas as portas TCP e UDP no Windows, mostrando quais estão abertas, quem está usando e o processo associado.
 ```text
 ✅ Menu interativo no início (tempo de atualização, se quer salvar log, caminho do log).
 ✅ Registro de tempo total de execução.
